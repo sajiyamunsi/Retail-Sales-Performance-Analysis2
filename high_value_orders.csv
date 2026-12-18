@@ -1,0 +1,6 @@
+Order_ID,Customer,Product,Category,Total_Sales
+101,Amit,Laptop,Electronics,50000.0
+104,Priya,Mobile,Electronics,25000.0
+107,Rohan,Monitor,Electronics,24000.0
+109,Karan,Laptop,Electronics,45000.0
+111,Arjun,Mobile,Electronics,50000.0
