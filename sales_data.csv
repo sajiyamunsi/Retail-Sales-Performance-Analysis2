@@ -1,13 +1,1 @@
-Order_ID,Order_Date,Customer,Product,Category,Quantity,Price
-101,2026-01-01,Amit,Laptop,Electronics,1,50000
-102,2026-01-02,Neha,Mouse,Accessories,2,500
-103,2026-01-03,Rahul,Chair,Furniture,2,3000
-104,2026-01-04,Priya,Mobile,Electronics,1,25000
-105,2026-01-05,Ankit,Keyboard,Accessories,1,1500
-106,2026-01-06,Simran,Table,Furniture,1,8000
-107,2026-01-07,Rohan,Monitor,Electronics,2,12000
-108,2026-01-08,Pooja,Mouse,Accessories,3,500
-109,2026-01-09,Karan,Laptop,Electronics,1,45000
-110,2026-01-10,Meena,Chair,Furniture,1,3000
-111,2026-01-11,Arjun,Mobile,Electronics,2,25000
-112,2026-01-12,Divya,Keyboard,Accessories,2,1600
+
