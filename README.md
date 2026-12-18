@@ -77,3 +77,16 @@ Retail_Sales_Performance_Analysis/
 
 ## Author
 Munsi Sajiya
+
+## Business Insights
+
+1. Electronics generated the highest revenue of ₹194,000.
+2. Accessories generated ₹7,200 in revenue.
+3. Furniture generated ₹17,000 in revenue.
+4. Total revenue from all 12 orders was ₹218,200.
+5. Five orders had sales above ₹20,000.
+6. All 12 records passed the data validation checks.
+
+## Conclusion
+
+This project demonstrates how Python can be used to analyze retail sales data, calculate business metrics, identify high-value orders, validate records, and generate reports for business decision-making.
